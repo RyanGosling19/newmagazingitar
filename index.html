@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Магазин Гитар — Главная</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="container header__wrap">
+            <div class="logo">Магазин Гитар</div>
+            <div class="header__contacts">
+                <a href="tel:88005553535">8 (800) 555‑35‑35</a>
+                <a href="#">VK</a>
+                <a href="#">Telegram</a>
+            </div>
+            <div class="header__actions">
+                <a class="btn" href="login.html">Вход / Регистрация</a>
+                <a class="btn btn-cart" href="cart.html">Корзина</a>
+            </div>
+        </div>
+        <nav class="nav">
+            <ul class="nav__list container">
+                <li><a class="active" href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="reviews.html">Отзывы</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+                <li><a href="delivery.html">Оплата и доставка</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="slider container">
+        <div class="slide"> Скидки до 20% на электрогитары!</div>
+        <div class="slide"> Новинки 2025 года уже в продаже</div>
+    </section>
+
+    <section class="popular container">
+        <h2>Популярные товары</h2>
+        <div class="cards">
+            <div class="card">
+                <img src="pic/cg1.jpeg" alt="Классическая гитара" />
+                <h3>Классическая Гитара</h3>
+                <p>Отличный вариант для новичков и профессионалов.</p>
+                <div class="card__actions">
+                    <a href="cg.html" class="btn">Подробнее</a>
+                    <button class="btn btn-buy">Купить</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="pic/eg1.jpeg" alt="Электрогитара" />
+                <h3>Электрогитара</h3>
+                <p>Мощный звук и стиль для рок‑сцены.</p>
+                <div class="card__actions">
+                    <a href="eg.html" class="btn">Подробнее</a>
+                    <button class="btn btn-buy">Купить</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <img src="pic/bg1.jpeg" alt="Бас‑гитара" />
+                <h3>Бас-гитара</h3>
+                <p>Надёжный низ для любой группы.</p>
+                <div class="card__actions">
+                    <a href="bg.html" class="btn">Подробнее</a>
+                    <button class="btn btn-buy">Купить</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews container">
+        <h2>Отзывы наших клиентов</h2>
+        <div class="reviews__slider">
+            <div class="review">
+                <img src="pic/rev1.png" alt="Отзыв 1" />
+                <p>«Отличный магазин! Быстрая доставка и прекрасный звук у инструмента.»</p>
+            </div>
+            <div class="review">
+                <img src="pic/rev2.png" alt="Отзыв 2" />
+                <p>«Купил электрогитару — качество на высоте. Спасибо!»</p>
+            </div>
+        </div>
+        <div class="reviews__actions">
+            <a class="btn" href="add_review.html">Оставить отзыв</a>
+            <a class="btn" href="reviews.html">Все отзывы</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container footer__wrap">
+            <div>
+                <h4>Меню</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <p>Тел.: 8 (800) 555‑35‑35</p>
+                <p>Email: guitarshop@mail.ru</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.querySelectorAll('.btn-buy').forEach(btn => {
+            btn.addEventListener('click', () => alert('Товар добавлен в корзину!'));
+        });
+    </script>
+</body>
+</html>

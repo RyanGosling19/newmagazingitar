@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Магазин Гитар — Корзина</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <header class="header">
+        <div class="container header__wrap">
+            <div class="logo">Магазин Гитар</div>
+            <div class="header__contacts">
+                <a href="tel:88005553535">8 (800) 555‑35‑35</a>
+                <a href="#">VK</a>
+                <a href="#">Telegram</a>
+            </div>
+            <div class="header__actions">
+                <a class="btn" href="login.html">Вход / Регистрация</a>
+                <a class="btn btn-cart active-cart" href="cart.html">Корзина</a>
+            </div>
+        </div>
+        <nav class="nav">
+            <ul class="nav__list container">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="reviews.html">Отзывы</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+                <li><a href="delivery.html">Оплата и доставка</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container cart-page">
+        <h1>Корзина товаров</h1>
+        
+        <div class="cart-wrapper">
+            <div class="cart-items">
+                <!-- Пустая корзина -->
+                <div class="cart-empty" id="cart-empty">
+                    <img src="pic/cart-empty.png" alt="Корзина пуста" style="max-width: 200px; margin: 20px auto; display: block;">
+                    <h3>Ваша корзина пуста</h3>
+                    <p>Добавьте товары из каталога, чтобы сделать заказ</p>
+                    <a href="catalog.html" class="btn btn-catalog">Перейти в каталог</a>
+                </div>
+                
+                <!-- Список товаров в корзине -->
+                <div class="cart-items-list" id="cart-items-list" style="display: none;">
+                    <div class="cart-item">
+                        <div class="cart-item__image">
+                            <img src="pic/cg1.jpeg" alt="Классическая гитара">
+                        </div>
+                        <div class="cart-item__info">
+                            <h3>Классическая гитара Standard</h3>
+                            <p>Код товара: CG-001</p>
+                            <p class="cart-item__stock">В наличии</p>
+                        </div>
+                        <div class="cart-item__quantity">
+                            <button class="quantity-btn minus">−</button>
+                            <input type="number" class="quantity-input" value="1" min="1" max="10">
+                            <button class="quantity-btn plus">+</button>
+                        </div>
+                        <div class="cart-item__price">
+                            <span class="price-current">8 900 ₽</span>
+                        </div>
+                        <div class="cart-item__remove">
+                            <button class="btn-remove">×</button>
+                        </div>
+                    </div>
+                    
+                    <div class="cart-item">
+                        <div class="cart-item__image">
+                            <img src="pic/eg1.jpeg" alt="Электрогитара">
+                        </div>
+                        <div class="cart-item__info">
+                            <h3>Электрогитара RockStar</h3>
+                            <p>Код товара: EG-001</p>
+                            <p class="cart-item__stock">В наличии</p>
+                        </div>
+                        <div class="cart-item__quantity">
+                            <button class="quantity-btn minus">−</button>
+                            <input type="number" class="quantity-input" value="1" min="1" max="10">
+                            <button class="quantity-btn plus">+</button>
+                        </div>
+                        <div class="cart-item__price">
+                            <span class="price-current">21 900 ₽</span>
+                            <span class="price-old">25 900 ₽</span>
+                        </div>
+                        <div class="cart-item__remove">
+                            <button class="btn-remove">×</button>
+                        </div>
+                    </div>
+                    
+                    <div class="cart-item">
+                        <div class="cart-item__image">
+                            <img src="pic/bg1.jpeg" alt="Бас-гитара">
+                        </div>
+                        <div class="cart-item__info">
+                            <h3>Бас-гитара Standard Bass</h3>
+                            <p>Код товара: BG-001</p>
+                            <p class="cart-item__stock">В наличии</p>
+                        </div>
+                        <div class="cart-item__quantity">
+                            <button class="quantity-btn minus">−</button>
+                            <input type="number" class="quantity-input" value="1" min="1" max="10">
+                            <button class="quantity-btn plus">+</button>
+                        </div>
+                        <div class="cart-item__price">
+                            <span class="price-current">18 900 ₽</span>
+                        </div>
+                        <div class="cart-item__remove">
+                            <button class="btn-remove">×</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="cart-summary">
+                <h3>Ваш заказ</h3>
+                
+                <div class="summary-details">
+                    <div class="summary-row">
+                        <span>Товары (3)</span>
+                        <span id="items-total">49 700 ₽</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Скидка</span>
+                        <span id="discount-total" style="color: #cd3206;">-4 000 ₽</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Доставка</span>
+                        <span id="delivery-cost">0 ₽</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Итого</span>
+                        <span id="order-total">45 700 ₽</span>
+                    </div>
+                </div>
+                
+                <div class="promo-code">
+                    <input type="text" id="promo-input" placeholder="Промокод">
+                    <button id="apply-promo" class="btn">Применить</button>
+                </div>
+                
+                <div class="delivery-options">
+                    <h4>Способ доставки</h4>
+                    <label class="delivery-option">
+                        <input type="radio" name="delivery" value="pickup" checked>
+                        <span>Самовывоз из магазина (бесплатно)</span>
+                    </label>
+                    <label class="delivery-option">
+                        <input type="radio" name="delivery" value="courier">
+                        <span>Курьерская доставка (500 ₽)</span>
+                    </label>
+                    <label class="delivery-option">
+                        <input type="radio" name="delivery" value="post">
+                        <span>Почта России (300 ₽)</span>
+                    </label>
+                </div>
+                
+                <button id="checkout-btn" class="btn btn-checkout">Перейти к оформлению</button>
+                
+                <div class="cart-continue">
+                    <a href="catalog.html">← Продолжить покупки</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="cart-recommendations">
+            <h3>С этим товаром также покупают</h3>
+            <div class="cards">
+                <div class="card">
+                    <img src="pic/struny.jpeg" alt="Гитарные струны" />
+                    <h3>Гитарные струны</h3>
+                    <p>Набор струн для акустической гитары</p>
+                    <div class="price">590 ₽</div>
+                    <div class="card__actions">
+                        <button class="btn btn-buy">Добавить в корзину</button>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <img src="pic/remen.jpg" alt="Гитарный ремень" />
+                    <h3>Гитарный ремень</h3>
+                    <p>Кожаный ремень для гитары</p>
+                    <div class="price">1 290 ₽</div>
+                    <div class="card__actions">
+                        <button class="btn btn-buy">Добавить в корзину</button>
+                    </div>
+                </div>
+                
+                <div class="card">
+                    <img src="pic/chehol.jpg" alt="Чехол для гитары" />
+                    <h3>Чехол для гитары</h3>
+                    <p>Защитный чехол для акустической гитары</p>
+                    <div class="price">2 490 ₽</div>
+                    <div class="card__actions">
+                        <button class="btn btn-buy">Добавить в корзину</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__wrap">
+            <div>
+                <h4>Меню</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <p>Тел.: 8 (800) 555‑35‑35</p>
+                <p>Email: guitarshop@mail.ru</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Инициализация корзины (показываем наполненную корзину)
+        document.addEventListener('DOMContentLoaded', function() {
+            // Скрываем пустую корзину, показываем наполненную
+            document.getElementById('cart-empty').style.display = 'none';
+            document.getElementById('cart-items-list').style.display = 'block';
+            
+            // Функция обновления общей суммы
+            function updateTotal() {
+                // В реальном приложении здесь был бы расчет на основе данных корзины
+                const itemsTotal = 49700;
+                const discount = 4000;
+                const delivery = 0;
+                const total = itemsTotal - discount + delivery;
+                
+                document.getElementById('items-total').textContent = formatPrice(itemsTotal);
+                document.getElementById('discount-total').textContent = `-${formatPrice(discount)}`;
+                document.getElementById('delivery-cost').textContent = formatPrice(delivery);
+                document.getElementById('order-total').textContent = formatPrice(total);
+            }
+            
+            // Форматирование цены
+            function formatPrice(price) {
+                return price.toLocaleString('ru-RU') + ' ₽';
+            }
+            
+            // Обработчики для кнопок изменения количества
+            document.querySelectorAll('.quantity-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const input = this.parentNode.querySelector('.quantity-input');
+                    let value = parseInt(input.value);
+                    
+                    if (this.classList.contains('plus')) {
+                        if (value < 10) input.value = value + 1;
+                    } else if (this.classList.contains('minus')) {
+                        if (value > 1) input.value = value - 1;
+                    }
+                    
+                    // Обновляем общую сумму при изменении количества
+                    updateTotal();
+                });
+            });
+            
+            // Обработчики для удаления товаров
+            document.querySelectorAll('.btn-remove').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const cartItem = this.closest('.cart-item');
+                    cartItem.style.opacity = '0';
+                    setTimeout(() => {
+                        cartItem.remove();
+                        // Проверяем, есть ли еще товары в корзине
+                        const items = document.querySelectorAll('.cart-item').length;
+                        if (items === 0) {
+                            document.getElementById('cart-empty').style.display = 'block';
+                            document.getElementById('cart-items-list').style.display = 'none';
+                        }
+                        updateTotal();
+                    }, 300);
+                });
+            });
+            
+            // Обработчик для промокода
+            document.getElementById('apply-promo').addEventListener('click', function() {
+                const promoInput = document.getElementById('promo-input');
+                const promoCode = promoInput.value.trim();
+                
+                if (promoCode === '') {
+                    alert('Введите промокод');
+                    return;
+                }
+                
+                if (promoCode.toUpperCase() === 'GUITAR10') {
+                    alert('Промокод применен! Скидка 10%');
+                    // Здесь будет логика применения скидки
+                } else {
+                    alert('Промокод недействителен');
+                }
+            });
+            
+            // Обработчик для выбора доставки
+            document.querySelectorAll('input[name="delivery"]').forEach(radio => {
+                radio.addEventListener('change', function() {
+                    let deliveryCost = 0;
+                    if (this.value === 'courier') deliveryCost = 500;
+                    if (this.value === 'post') deliveryCost = 300;
+                    
+                    document.getElementById('delivery-cost').textContent = formatPrice(deliveryCost);
+                    updateTotal();
+                });
+            });
+            
+            // Обработчик для кнопки оформления заказа
+            document.getElementById('checkout-btn').addEventListener('click', function() {
+                alert('Заказ оформлен! Скоро с вами свяжется менеджер для подтверждения.');
+                // В реальном приложении здесь был бы переход на страницу оформления заказа
+            });
+            
+            // Обработчики для кнопок "Добавить в корзину" в рекомендациях
+            document.querySelectorAll('.cart-recommendations .btn-buy').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    alert('Товар добавлен в корзину!');
+                    // В реальном приложении здесь была бы логика добавления товара в корзину
+                });
+            });
+            
+            // Инициализируем общую сумму
+            updateTotal();
+        });
+    </script>
+</body>
+</html>

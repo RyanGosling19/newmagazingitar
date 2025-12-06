@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Магазин Гитар — Отзывы</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__wrap">
+            <div class="logo">Магазин Гитар</div>
+            <div class="header__contacts">
+                <a href="tel:88005553535">8 (800) 555‑35‑35</a>
+                <a href="#">VK</a>
+                <a href="#">Telegram</a>
+            </div>
+            <div class="header__actions">
+                <a class="btn" href="login.html">Вход / Регистрация</a>
+                <a class="btn btn-cart" href="cart.html">Корзина</a>
+            </div>
+        </div>
+        <nav class="nav">
+            <ul class="nav__list container">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a class="active" href="reviews.html">Отзывы</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+                <li><a href="delivery.html">Оплата и доставка</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container reviews-page">
+        <h1>Отзывы наших клиентов</h1>
+        
+        <div class="reviews-stats">
+            <div class="stats-card">
+                <div class="stats-number">4.8</div>
+                <div class="stars">
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star"></i>
+                    <i class="fas fa-star-half-alt"></i>
+                </div>
+                <p>Средняя оценка</p>
+            </div>
+            <div class="stats-card">
+                <div class="stats-number">142</div>
+                <p>Всего отзывов</p>
+            </div>
+            <div class="stats-card">
+                <div class="stats-number">98%</div>
+                <p>Положительных</p>
+            </div>
+        </div>
+
+        <div class="reviews-content">
+            <div class="reviews-list">
+                <h2>Последние отзывы</h2>
+                
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div>
+                                <h3>Александр Петров</h3>
+                                <div class="review-meta">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="review-date">15 мая 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-product">
+                            Купил: <a href="eg.html">Электрогитара RockStar</a>
+                        </div>
+                    </div>
+                    <div class="review-body">
+                        <p>Отличная гитара за свои деньги! Звук чистый, громкий, мензура идеальная. Пришла в заводской упаковке, все целое. Настройка держится уже месяц без проблем. Особенно порадовала быстрая доставка — заказал в понедельник, в среду уже играл. Спасибо магазину!</p>
+                    </div>
+                    <div class="review-footer">
+                        <button class="like-btn"><i class="far fa-thumbs-up"></i> Полезно (24)</button>
+                        <button class="reply-btn"><i class="far fa-comment"></i> Ответить</button>
+                    </div>
+                    <div class="review-reply">
+                        <div class="reply-header">
+                            <div class="reviewer-avatar store">
+                                <i class="fas fa-store"></i>
+                            </div>
+                            <div>
+                                <h4>Магазин Гитар</h4>
+                                <span class="review-date">16 мая 2024</span>
+                            </div>
+                        </div>
+                        <div class="reply-body">
+                            <p>Александр, спасибо за отзыв! Рады, что гитара вас порадовала. Желаем творческих успехов и ждем вас снова!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div>
+                                <h3>Мария Смирнова</h3>
+                                <div class="review-meta">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="far fa-star"></i>
+                                    </div>
+                                    <span class="review-date">10 мая 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-product">
+                            Купила: <a href="cg.html">Классическая гитара Standard</a>
+                        </div>
+                    </div>
+                    <div class="review-body">
+                        <p>Покупала первую гитару для дочки. Очень довольны! Инструмент качественный, звук приятный. Дочка занимается с удовольствием. Отдельное спасибо консультанту за помощь в выборе — все подробно объяснил, показал разные варианты. Доставка быстрая, упаковка надежная.</p>
+                    </div>
+                    <div class="review-footer">
+                        <button class="like-btn"><i class="far fa-thumbs-up"></i> Полезно (18)</button>
+                        <button class="reply-btn"><i class="far fa-comment"></i> Ответить</button>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div>
+                                <h3>Дмитрий Волков</h3>
+                                <div class="review-meta">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                    </div>
+                                    <span class="review-date">3 мая 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-product">
+                            Купил: <a href="bg.html">Бас-гитара Standard Bass</a>
+                        </div>
+                    </div>
+                    <div class="review-body">
+                        <p>Играю в группе уже 5 лет, это моя третья бас-гитара. Качество на высоте! Гриф удобный, звук глубокий и сочный. Заказывал с доставкой в другой город — пришла быстро, без повреждений. Цена приятно удивила, дешевле чем в других магазинах. Рекомендую!</p>
+                        <div class="review-photos">
+                            <img src="pic/bg1.jpeg" alt="Фото гитары">
+                            <img src="pic/chehol.jpg" alt="Фото гитары в кейсе">
+                        </div>
+                    </div>
+                    <div class="review-footer">
+                        <button class="like-btn"><i class="far fa-thumbs-up"></i> Полезно (31)</button>
+                        <button class="reply-btn"><i class="far fa-comment"></i> Ответить</button>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="review-header">
+                        <div class="reviewer-info">
+                            <div class="reviewer-avatar">
+                                <i class="fas fa-user"></i>
+                            </div>
+                            <div>
+                                <h3>Екатерина Козлова</h3>
+                                <div class="review-meta">
+                                    <div class="stars">
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star"></i>
+                                        <i class="fas fa-star-half-alt"></i>
+                                    </div>
+                                    <span class="review-date">25 апреля 2024</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="review-product">
+                            Купила: <a href="catalog.html">Акустическая гитара Dreadnought</a>
+                        </div>
+                    </div>
+                    <div class="review-body">
+                        <p>Гитара просто прекрасная! Звук объемный, громкий. Дерево качественное, лак ровный. Пришла хорошо настроенная, колки плавные. Единственное — немного тяжеловата, но для домашних занятий это не проблема. Спасибо за оперативную доставку и хорошую упаковку!</p>
+                    </div>
+                    <div class="review-footer">
+                        <button class="like-btn"><i class="far fa-thumbs-up"></i> Полезно (12)</button>
+                        <button class="reply-btn"><i class="far fa-comment"></i> Ответить</button>
+                    </div>
+                </div>
+
+                <div class="load-more">
+                    <button id="load-more-reviews" class="btn">Показать еще отзывы</button>
+                </div>
+            </div>
+
+            <div class="reviews-sidebar">
+                <div class="sidebar-card">
+                    <h3>Оставить отзыв</h3>
+                    <form id="review-form" class="review-form">
+                        <div class="form-group">
+                            <label for="reviewer-name">Ваше имя</label>
+                            <input type="text" id="reviewer-name" placeholder="Как к вам обращаться?" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="review-product">О каком товаре отзыв?</label>
+                            <select id="review-product">
+                                <option value="">Выберите товар</option>
+                                <option value="Классическая гитара Standard">Классическая гитара Standard</option>
+                                <option value="Электрогитара RockStar">Электрогитара RockStar</option>
+                                <option value="Бас-гитара Standard Bass">Бас-гитара Standard Bass</option>
+                                <option value="Акустическая гитара Dreadnought">Акустическая гитара Dreadnought</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label>Ваша оценка</label>
+                            <div class="rating-stars">
+                                <i class="far fa-star" data-rating="1"></i>
+                                <i class="far fa-star" data-rating="2"></i>
+                                <i class="far fa-star" data-rating="3"></i>
+                                <i class="far fa-star" data-rating="4"></i>
+                                <i class="far fa-star" data-rating="5"></i>
+                            </div>
+                            <input type="hidden" id="rating-value" value="5">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="review-text">Текст отзыва</label>
+                            <textarea id="review-text" rows="5" placeholder="Поделитесь вашим опытом..." required></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="review-photos">Фотографии (необязательно)</label>
+                            <input type="file" id="review-photos" accept="image/*" multiple>
+                            <small>Можно загрузить до 3 фотографий</small>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-submit">Опубликовать отзыв</button>
+                    </form>
+                </div>
+                
+                <div class="sidebar-card">
+                    <h3>Правила публикации</h3>
+                    <ul class="rules-list">
+                        <li><i class="fas fa-check-circle"></i> Отзывы публикуются после проверки модератором</li>
+                        <li><i class="fas fa-check-circle"></i> Не допускаются оскорбления и нецензурная лексика</li>
+                        <li><i class="fas fa-check-circle"></i> Отзывы должны быть основаны на реальном опыте</li>
+                        <li><i class="fas fa-check-circle"></i> Фотографии должны соответствовать товару</li>
+                        <li><i class="fas fa-check-circle"></i> Запрещена реклама других магазинов</li>
+                    </ul>
+                </div>
+                
+                <div class="sidebar-card">
+                    <h3>Самые полезные отзывы</h3>
+                    <div class="helpful-review">
+                        <h4>Иван Сергеев</h4>
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p>"Покупал электрогитару для концертов. Звук мощный, качество сборки отличное..."</p>
+                        <a href="#" class="read-more">Читать полностью</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__wrap">
+            <div>
+                <h4>Меню</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <p>Тел.: 8 (800) 555‑35‑35</p>
+                <p>Email: guitarshop@mail.ru</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Рейтинг звездами
+            const stars = document.querySelectorAll('.rating-stars .fa-star');
+            const ratingValue = document.getElementById('rating-value');
+            
+            stars.forEach(star => {
+                star.addEventListener('click', function() {
+                    const rating = this.getAttribute('data-rating');
+                    ratingValue.value = rating;
+                    
+                    stars.forEach((s, index) => {
+                        if (index < rating) {
+                            s.classList.remove('far');
+                            s.classList.add('fas');
+                        } else {
+                            s.classList.remove('fas');
+                            s.classList.add('far');
+                        }
+                    });
+                });
+                
+                star.addEventListener('mouseover', function() {
+                    const rating = this.getAttribute('data-rating');
+                    
+                    stars.forEach((s, index) => {
+                        if (index < rating) {
+                            s.classList.add('hover');
+                        } else {
+                            s.classList.remove('hover');
+                        }
+                    });
+                });
+            });
+            
+            // Сброс рейтинга при уходе мыши
+            document.querySelector('.rating-stars').addEventListener('mouseleave', function() {
+                const currentRating = ratingValue.value;
+                
+                stars.forEach((s, index) => {
+                    if (index < currentRating) {
+                        s.classList.remove('far');
+                        s.classList.add('fas');
+                    } else {
+                        s.classList.remove('fas');
+                        s.classList.add('far');
+                    }
+                    s.classList.remove('hover');
+                });
+            });
+            
+            // Обработка формы отзыва
+            document.getElementById('review-form').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const name = document.getElementById('reviewer-name').value;
+                const product = document.getElementById('review-product').value;
+                const rating = ratingValue.value;
+                const text = document.getElementById('review-text').value;
+                
+                if (!name || !product || !text) {
+                    alert('Пожалуйста, заполните все обязательные поля');
+                    return;
+                }
+                
+                // Здесь в реальном приложении была бы отправка на сервер
+                alert('Спасибо за ваш отзыв! Он будет опубликован после проверки модератором.');
+                
+                // Очистка формы
+                this.reset();
+                
+                // Сброс звезд к значению по умолчанию
+                ratingValue.value = 5;
+                stars.forEach((s, index) => {
+                    if (index < 5) {
+                        s.classList.remove('far');
+                        s.classList.add('fas');
+                    } else {
+                        s.classList.remove('fas');
+                        s.classList.add('far');
+                    }
+                });
+            });
+            
+            // Кнопки "Полезно"
+            document.querySelectorAll('.like-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const countElement = this.querySelector('.fa-thumbs-up').nextSibling;
+                    let count = parseInt(countElement.textContent.match(/\d+/)[0]);
+                    
+                    if (this.classList.contains('liked')) {
+                        count--;
+                        this.classList.remove('liked');
+                        this.querySelector('.fa-thumbs-up').classList.remove('fas');
+                        this.querySelector('.fa-thumbs-up').classList.add('far');
+                    } else {
+                        count++;
+                        this.classList.add('liked');
+                        this.querySelector('.fa-thumbs-up').classList.remove('far');
+                        this.querySelector('.fa-thumbs-up').classList.add('fas');
+                    }
+                    
+                    countElement.textContent = ` Полезно (${count})`;
+                });
+            });
+            
+            // Кнопки "Ответить"
+            document.querySelectorAll('.reply-btn').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const reviewCard = this.closest('.review-card');
+                    const replyForm = document.createElement('div');
+                    replyForm.className = 'reply-form';
+                    replyForm.innerHTML = `
+                        <h4>Оставить ответ</h4>
+                        <form class="quick-reply-form">
+                            <textarea placeholder="Ваш ответ..." rows="3"></textarea>
+                            <div class="reply-actions">
+                                <button type="submit" class="btn btn-small">Отправить</button>
+                                <button type="button" class="btn btn-small btn-cancel">Отмена</button>
+                            </div>
+                        </form>
+                    `;
+                    
+                    // Вставляем форму после кнопок
+                    const reviewFooter = this.closest('.review-footer');
+                    reviewCard.insertBefore(replyForm, reviewFooter.nextSibling);
+                    
+                    // Обработка отправки быстрого ответа
+                    const replyFormElement = reviewCard.querySelector('.quick-reply-form');
+                    replyFormElement.addEventListener('submit', function(e) {
+                        e.preventDefault();
+                        const replyText = this.querySelector('textarea').value;
+                        
+                        if (replyText.trim()) {
+                            // Здесь в реальном приложении была бы отправка на сервер
+                            alert('Ваш ответ отправлен! После проверки он будет опубликован.');
+                            replyForm.remove();
+                        }
+                    });
+                    
+                    // Отмена ответа
+                    reviewCard.querySelector('.btn-cancel').addEventListener('click', function() {
+                        replyForm.remove();
+                    });
+                });
+            });
+            
+            // Кнопка "Показать еще отзывы"
+            document.getElementById('load-more-reviews').addEventListener('click', function() {
+                // Здесь в реальном приложении была бы загрузка дополнительных отзывов с сервера
+                this.textContent = 'Загрузка...';
+                this.disabled = true;
+                
+                setTimeout(() => {
+                    alert('В реальном приложении здесь загружались бы дополнительные отзывы');
+                    this.textContent = 'Показать еще отзывы';
+                    this.disabled = false;
+                }, 1000);
+            });
+        });
+    </script>
+</body>
+</html>

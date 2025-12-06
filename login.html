@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8" />
+    <title>Вход и регистрация — Магазин Гитар</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__wrap">
+            <div class="logo">Магазин Гитар</div>
+            <div class="header__contacts">
+                <a href="tel:88005553535">8 (800) 555‑35‑35</a>
+                <a href="#">VK</a>
+                <a href="#">Telegram</a>
+            </div>
+            <div class="header__actions">
+                <a class="btn btn-login" href="login.html">Вход / Регистрация</a>
+                <a class="btn btn-cart" href="cart.html">Корзина</a>
+            </div>
+        </div>
+        <nav class="nav">
+            <ul class="nav__list container">
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="catalog.html">Каталог</a></li>
+                <li><a href="reviews.html">Отзывы</a></li>
+                <li><a href="contacts.html">Контакты</a></li>
+                <li><a href="delivery.html">Оплата и доставка</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container auth-page">
+        <div class="auth-container">
+            <div class="auth-header">
+                <h1>Добро пожаловать!</h1>
+                <p>Войдите в свой аккаунт или создайте новый</p>
+            </div>
+            
+            <div class="auth-tabs">
+                <button class="auth-tab active" id="tabLogin" onclick="switchTab('login')">
+                    <i class="fas fa-sign-in-alt"></i> Вход
+                </button>
+                <button class="auth-tab" id="tabRegister" onclick="switchTab('register')">
+                    <i class="fas fa-user-plus"></i> Регистрация
+                </button>
+            </div>
+
+            <div class="auth-content">
+                <!-- Форма входа -->
+                <form id="loginForm" class="auth-form active">
+                    <div class="form-group">
+                        <label for="loginEmail">
+                            <i class="fas fa-envelope"></i> Email
+                        </label>
+                        <input type="email" id="loginEmail" placeholder="Ваш email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="loginPassword">
+                            <i class="fas fa-lock"></i> Пароль
+                        </label>
+                        <div class="password-input">
+                            <input type="password" id="loginPassword" placeholder="Ваш пароль" required>
+                            <button type="button" class="toggle-password">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="form-options">
+                        <label class="checkbox">
+                            <input type="checkbox" id="rememberMe">
+                            <span>Запомнить меня</span>
+                        </label>
+                        <a href="#forgot-password" class="forgot-password">Забыли пароль?</a>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-auth">
+                        <i class="fas fa-sign-in-alt"></i> Войти
+                    </button>
+                    
+                    <div class="auth-divider">
+                        <span>или войдите через</span>
+                    </div>
+                    
+                    <div class="social-auth">
+                        <button type="button" class="btn-social vk">
+                            <i class="fab fa-vk"></i> ВКонтакте
+                        </button>
+                        <button type="button" class="btn-social google">
+                            <i class="fab fa-google"></i> Google
+                        </button>
+                    </div>
+                </form>
+
+                <!-- Форма регистрации -->
+                <form id="registerForm" class="auth-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="registerFirstName">
+                                <i class="fas fa-user"></i> Имя
+                            </label>
+                            <input type="text" id="registerFirstName" placeholder="Имя" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="registerLastName">
+                                <i class="fas fa-user"></i> Фамилия
+                            </label>
+                            <input type="text" id="registerLastName" placeholder="Фамилия" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="registerEmail">
+                            <i class="fas fa-envelope"></i> Email
+                        </label>
+                        <input type="email" id="registerEmail" placeholder="Ваш email" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="registerPhone">
+                            <i class="fas fa-phone"></i> Телефон
+                        </label>
+                        <input type="tel" id="registerPhone" placeholder="+7 (999) 123-45-67">
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="registerPassword">
+                            <i class="fas fa-lock"></i> Пароль
+                        </label>
+                        <div class="password-input">
+                            <input type="password" id="registerPassword" placeholder="Придумайте пароль" required>
+                            <button type="button" class="toggle-password">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                        <div class="password-strength">
+                            <div class="strength-bar"></div>
+                            <span class="strength-text">Надежность пароля: <span>слабый</span></span>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="registerConfirmPassword">
+                            <i class="fas fa-lock"></i> Подтвердите пароль
+                        </label>
+                        <div class="password-input">
+                            <input type="password" id="registerConfirmPassword" placeholder="Повторите пароль" required>
+                            <button type="button" class="toggle-password">
+                                <i class="fas fa-eye"></i>
+                            </button>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="checkbox">
+                            <input type="checkbox" id="newsletter" checked>
+                            <span>Получать новости и специальные предложения</span>
+                        </label>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label class="checkbox required">
+                            <input type="checkbox" id="agreement" required>
+                            <span>Я согласен с <a href="#">Пользовательским соглашением</a> и <a href="#">Политикой конфиденциальности</a></span>
+                        </label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-auth">
+                        <i class="fas fa-user-plus"></i> Зарегистрироваться
+                    </button>
+                </form>
+            </div>
+            
+            <div class="auth-benefits">
+                <h3>Преимущества аккаунта</h3>
+                <div class="benefits-grid">
+                    <div class="benefit">
+                        <i class="fas fa-history"></i>
+                        <h4>История заказов</h4>
+                        <p>Все ваши покупки в одном месте</p>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-tags"></i>
+                        <h4>Специальные скидки</h4>
+                        <p>Персональные предложения и промокоды</p>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-shipping-fast"></i>
+                        <h4>Быстрая оплата</h4>
+                        <p>Сохранённые данные для ускоренного оформления</p>
+                    </div>
+                    <div class="benefit">
+                        <i class="fas fa-heart"></i>
+                        <h4>Избранное</h4>
+                        <p>Сохраняйте понравившиеся товары</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Модальное окно восстановления пароля -->
+        <div id="forgotPasswordModal" class="modal">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h3>Восстановление пароля</h3>
+                    <button class="close-modal">&times;</button>
+                </div>
+                <div class="modal-body">
+                    <p>Введите email, указанный при регистрации. Мы вышлем инструкцию по восстановлению пароля.</p>
+                    <form id="forgotPasswordForm">
+                        <div class="form-group">
+                            <input type="email" placeholder="Ваш email" required>
+                        </div>
+                        <button type="submit" class="btn">Отправить инструкцию</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer__wrap">
+            <div>
+                <h4>Меню</h4>
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="reviews.html">Отзывы</a></li>
+                    <li><a href="contacts.html">Контакты</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>Контакты</h4>
+                <p>Тел.: 8 (800) 555‑35‑35</p>
+                <p>Email: guitarshop@mail.ru</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Переключение между вкладками
+            window.switchTab = function(tab) {
+                // Скрыть все формы
+                document.querySelectorAll('.auth-form').forEach(form => {
+                    form.classList.remove('active');
+                });
+                
+                // Убрать активный класс со всех вкладок
+                document.querySelectorAll('.auth-tab').forEach(tabEl => {
+                    tabEl.classList.remove('active');
+                });
+                
+                // Показать нужную форму и активировать вкладку
+                if (tab === 'login') {
+                    document.getElementById('loginForm').classList.add('active');
+                    document.getElementById('tabLogin').classList.add('active');
+                } else {
+                    document.getElementById('registerForm').classList.add('active');
+                    document.getElementById('tabRegister').classList.add('active');
+                }
+            };
+            
+            // Показать/скрыть пароль
+            document.querySelectorAll('.toggle-password').forEach(button => {
+                button.addEventListener('click', function() {
+                    const input = this.parentNode.querySelector('input');
+                    const icon = this.querySelector('i');
+                    
+                    if (input.type === 'password') {
+                        input.type = 'text';
+                        icon.classList.remove('fa-eye');
+                        icon.classList.add('fa-eye-slash');
+                    } else {
+                        input.type = 'password';
+                        icon.classList.remove('fa-eye-slash');
+                        icon.classList.add('fa-eye');
+                    }
+                });
+            });
+            
+            // Проверка сложности пароля
+            const passwordInput = document.getElementById('registerPassword');
+            const strengthBar = document.querySelector('.strength-bar');
+            const strengthText = document.querySelector('.strength-text span');
+            
+            if (passwordInput) {
+                passwordInput.addEventListener('input', function() {
+                    const password = this.value;
+                    let strength = 0;
+                    
+                    // Проверки
+                    if (password.length >= 8) strength++;
+                    if (/[a-z]/.test(password)) strength++;
+                    if (/[A-Z]/.test(password)) strength++;
+                    if (/[0-9]/.test(password)) strength++;
+                    if (/[^a-zA-Z0-9]/.test(password)) strength++;
+                    
+                    // Обновление индикатора
+                    const width = strength * 20;
+                    strengthBar.style.width = width + '%';
+                    
+                    if (strength === 0) {
+                        strengthBar.style.backgroundColor = '#ff6b6b';
+                        strengthText.textContent = 'отсутствует';
+                    } else if (strength <= 2) {
+                        strengthBar.style.backgroundColor = '#ffa726';
+                        strengthText.textContent = 'слабый';
+                    } else if (strength <= 4) {
+                        strengthBar.style.backgroundColor = '#42a5f5';
+                        strengthText.textContent = 'средний';
+                    } else {
+                        strengthBar.style.backgroundColor = '#4caf50';
+                        strengthText.textContent = 'сильный';
+                    }
+                });
+            }
+            
+            // Проверка совпадения паролей
+            const confirmPassword = document.getElementById('registerConfirmPassword');
+            
+            if (confirmPassword) {
+                confirmPassword.addEventListener('input', function() {
+                    const password = passwordInput.value;
+                    const confirm = this.value;
+                    
+                    if (confirm && password !== confirm) {
+                        this.style.borderColor = '#ff6b6b';
+                    } else {
+                        this.style.borderColor = '#ddd';
+                    }
+                });
+            }
+            
+            // Форма входа
+            document.getElementById('loginForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                const email = document.getElementById('loginEmail').value;
+                const password = document.getElementById('loginPassword').value;
+                
+                // Здесь была бы отправка на сервер
+                alert(`Вход выполнен!\nEmail: ${email}`);
+                // В реальном приложении - редирект на главную или в личный кабинет
+            });
+            
+            // Форма регистрации
+            document.getElementById('registerForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const password = document.getElementById('registerPassword').value;
+                const confirm = document.getElementById('registerConfirmPassword').value;
+                
+                if (password !== confirm) {
+                    alert('Пароли не совпадают!');
+                    return;
+                }
+                
+                // Здесь была бы отправка на сервер
+                alert('Регистрация успешно завершена! На ваш email отправлено письмо с подтверждением.');
+                switchTab('login');
+            });
+            
+            // Социальные кнопки
+            document.querySelectorAll('.btn-social').forEach(btn => {
+                btn.addEventListener('click', function() {
+                    const provider = this.classList.contains('vk') ? 'ВКонтакте' : 'Google';
+                    alert(`Вход через ${provider} - в реальном приложении здесь была бы OAuth-авторизация`);
+                });
+            });
+            
+            // Модальное окно восстановления пароля
+            const forgotPasswordModal = document.getElementById('forgotPasswordModal');
+            const closeModal = document.querySelector('.close-modal');
+            
+            document.querySelectorAll('.forgot-password').forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    forgotPasswordModal.style.display = 'flex';
+                });
+            });
+            
+            closeModal.addEventListener('click', function() {
+                forgotPasswordModal.style.display = 'none';
+            });
+            
+            window.addEventListener('click', function(e) {
+                if (e.target === forgotPasswordModal) {
+                    forgotPasswordModal.style.display = 'none';
+                }
+            });
+            
+            // Форма восстановления пароля
+            document.getElementById('forgotPasswordForm').addEventListener('submit', function(e) {
+                e.preventDefault();
+                alert('Инструкция по восстановлению пароля отправлена на ваш email!');
+                forgotPasswordModal.style.display = 'none';
+            });
+            
+            // Маска для телефона
+            const phoneInput = document.getElementById('registerPhone');
+            if (phoneInput) {
+                phoneInput.addEventListener('input', function() {
+                    let value = this.value.replace(/\D/g, '');
+                    
+                    if (value.length === 0) {
+                        this.value = '';
+                        return;
+                    }
+                    
+                    let formattedValue = '+7';
+                    
+                    if (value.length > 1) {
+                        formattedValue += ' (' + value.substring(1, 4);
+                    }
+                    if (value.length >= 4) {
+                        formattedValue += ') ' + value.substring(4, 7);
+                    }
+                    if (value.length >= 7) {
+                        formattedValue += '-' + value.substring(7, 9);
+                    }
+                    if (value.length >= 9) {
+                        formattedValue += '-' + value.substring(9, 11);
+                    }
+                    
+                    this.value = formattedValue;
+                });
+            }
+        });
+    </script>
+</body>
+</html>
